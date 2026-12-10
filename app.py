@@ -1,3 +1,4 @@
+import os
 import streamlit as st
 from PIL import Image
 from src.detector import load_detector, predict_image
